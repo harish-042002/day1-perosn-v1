@@ -1,0 +1,10 @@
+# your own runs, images and brief stay on your machine
+runs/
+inputs/A/*
+inputs/B/*
+!inputs/A/.gitkeep
+!inputs/B/.gitkeep
+brief.md
+__pycache__/
+*.pyc
+.DS_Store
